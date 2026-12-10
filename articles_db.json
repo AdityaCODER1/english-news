@@ -1,5 +1,18 @@
 [
   {
+    "title": "Securing the Ledger: India’s Q-SAFE Initiative Targets Next-Gen Quantum Vulnerabilities in Financial Infrastructure",
+    "category": "Technology",
+    "slug": "india-qsafe-financial-infrastructure-quantum",
+    "content_html": "<p>As India’s digital economy scales at an unprecedented pace, the nation's financial institutions face a looming cryptographic challenge. To address these vulnerabilities ahead of global peers, the Reserve Bank of India has initiated a strategic focus under the banner of Q-SAFE, aiming to future-proof the country's banking and financial architecture against impending quantum computing threats.</p>\n<h2>Unveiling Preparedness Gaps Across Financial Institutions</h2>\n<p>A comprehensive survey conducted across 80 financial institutions by an RBI committee has laid bare substantial preparedness gaps within the sector. While India has successfully pioneered massive digital public infrastructure and instantaneous retail payments, the stark findings suggest that the financial ecosystem has scaled up digital banking far faster than its ability to anticipate next-generation technological threats.</p>\n<h2>The Imperative for Quantum-Safe Cryptography</h2>\n<p>Traditional encryption methods that currently secure sensitive financial transactions, customer data, and inter-bank communications remain vulnerable to future quantum computers capable of breaking legacy algorithms. The Q-SAFE initiative represents a proactive effort to bridge this gap, ensuring that India transitions systematically toward quantum-resistant security standards before global quantum capabilities mature.</p>\n<h2>Strategic Roadmap for India’s Digital Economy</h2>\n<p>Building quantum-safe financial infrastructure is critical to sustaining trust in India’s burgeoning fintech and digital banking landscape. As regulatory bodies and financial institutions align under the Q-SAFE framework, the strategic foresight demonstrated today will safeguard the nation's economic backbone against tomorrow's most sophisticated technological disruptions.</p>",
+    "image_url": "https://live.staticflickr.com/65535/52533388624_26f8627705_b.jpg",
+    "image_courtesy": "Photo Credit: 4nitsirk / Flickr (Representational)",
+    "original_link": "https://www.thehindu.com/business/q-safe-indias-bid-to-build-quantum-safe-financial-infrastructure-ahead-of-global-peers/article71798400.ece",
+    "source_name": "The Hindu Business",
+    "byline": "Newzire Technology Desk",
+    "date": "10 Dec 2026, 09:07 AM",
+    "iso_date": "2026-12-10T09:07:21+00:00"
+  },
+  {
     "title": "Foreign Investors Return to India as GDP Projections Target 7–7.5% Growth by 2027",
     "category": "Economy",
     "slug": "foreign-investors-return-india-gdp-growth",
