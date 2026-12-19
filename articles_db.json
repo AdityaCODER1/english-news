@@ -1,5 +1,18 @@
 [
   {
+    "title": "Microsoft Accelerates Post-Quantum Cryptography Shift to 2027 as AI Risks Mount",
+    "category": "Technology",
+    "slug": "microsoft-advances-quantum-security-deadline",
+    "content_html": "<p>In a significant recalibration of global cybersecurity timelines, Microsoft has advanced its deadline to migrate critical products and services to post-quantum cryptography to 2027. The company has moved up its transition roadmap by two years, driven by mounting concerns that rapidly evolving artificial intelligence capabilities are dramatically compressing the timeline required to compromise traditional cryptographic architectures.</p><h2>The Urgency of Post-Quantum Migration</h2><p>Modern global digital infrastructure, spanning sovereign banking networks, cloud ecosystems, and confidential enterprise systems, relies extensively on public-key encryption standards. The advent of advanced computing and accelerated artificial intelligence models presents novel vulnerabilities, potentially empowering adversaries to decrypt legacy protocols far earlier than previously anticipated. By expediting its transition to stronger post-quantum cryptographic defenses, Microsoft is addressing the strategic imperative to safeguard enterprise data and critical digital pathways before next-generation decryption methodologies become viable.</p><p>The company noted that emerging AI capabilities have directly injected urgency into this migration. The race toward quantum-resistant algorithms is no longer a theoretical exercise for the distant future; it has rapidly transformed into an immediate structural mandate for the world's leading technology and cloud infrastructure providers.</p><h2>Strategic Implications for Global and Indian Digital Ecosystems</h2><p>This acceleration carries profound implications for interconnected digital powerhouses such as India, where vast public digital platforms, fintech corridors, and mission-critical cloud deployments interface with hyperscale technology infrastructure. With Indian enterprises, defense networks, and digital public infrastructure (DPI) relying heavily on secure global enterprise tools, the move signals a broader imperative for domestic institutions to assess their own cryptographic readiness.</p><p>As global software architectures begin deprecating vulnerable encryption standards ahead of the 2027 deadline, governments and private enterprises alike must ensure seamless interoperability with post-quantum security protocols. Microsoft's two-year acceleration underscores that the defense of national digital assets requires forward-looking resilience, establishing proactive cryptographic modernization as a foundational pillar of sovereignty and digital security in the age of intelligent computing.</p>",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Hearing_of_Commissioner-designate_Thierry_Breton_%2849068586441%29.jpg",
+    "image_courtesy": "Photo Credit: European Parliament from EU / Wikimedia (Representational)",
+    "original_link": "https://www.thehindu.com/business/Industry/microsoft-advances-post-quantum-security-deadline-to-2027-citing-ai-risks/article71832671.ece",
+    "source_name": "The Hindu Business",
+    "byline": "Newzire Technology Desk",
+    "date": "19 Dec 2026, 08:42 PM",
+    "iso_date": "2026-12-19T20:42:33+00:00"
+  },
+  {
     "title": "Securing the Seaborne Lifeline: How Maritime Strength Underpins India’s Economic Future",
     "category": "Economy",
     "slug": "india-naval-strength-maritime-trade",
