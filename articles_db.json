@@ -1,5 +1,18 @@
 [
   {
+    "title": "From Fabrication to Ecosystem: The Next Leap for India’s Semiconductor Industry",
+    "category": "Economy",
+    "slug": "india-semiconductor-industry-commercial-success",
+    "content_html": "<p>As semiconductor chips begin rolling out of domestic production lines, India stands at a critical juncture in its high-tech industrial evolution. Transitioning from initial financial incentives and setup phases to full-scale commercial viability requires a robust, self-sustaining ecosystem capable of competing on the global stage. The true measure of success for the country's semiconductor mission will no longer be determined by capital allocation alone, but by whether homegrown facilities can secure discerning global customers and foster competitive domestic product development.</p><h2>Building Domestic IP and Global Competitiveness</h2><p>The next phase of India’s semiconductor journey demands a deliberate shift toward intellectual property creation and design capability. For domestic firms to stand on their own, the ecosystem must cultivate indigenous design houses and specialized engineering talent that can drive innovation from the silicon level up. Securing international market share means Indian-made chips must meet stringent global standards of efficiency, reliability, and cost-effectiveness, positioning the nation not just as a manufacturing hub, but as a vital node in the global high-tech supply chain.</p><h2>The Road Ahead for Sustainable Industrial Growth</h2><p>Sustaining this momentum will test the synergy between policymakers, industry leaders, and research institutions. As fabrication capacities expand, establishing ancillary industries, chemical suppliers, and advanced packaging facilities locally will be paramount to reducing import dependencies. By cementing its commercial footprint and generating robust domestic IP, India is poised to transform its ambitious technological vision into an enduring economic powerhouse.</p>",
+    "image_url": "https://live.staticflickr.com/2277/13183183773_7f31632daf_b.jpg",
+    "image_courtesy": "Photo Credit: eevblog / Flickr (Representational)",
+    "original_link": "https://www.thehindu.com/business/Industry/chips-are-rolling-out-now-india-has-to-build-an-industry/article71855963.ece",
+    "source_name": "The Hindu Business",
+    "byline": "Newzire Economy Desk",
+    "date": "27 Dec 2026, 07:19 PM",
+    "iso_date": "2026-12-27T19:19:11+00:00"
+  },
+  {
     "title": "Trust Attracts Capital, Says SEBI Chairman Tuhin Kanta Pandey as Regulator Prepares AI Security Guidelines",
     "category": "Economy",
     "slug": "sebi-ai-guidelines-capital-market",
@@ -1311,18 +1324,5 @@
     "iso_date": "2026-11-18T18:40:00+00:00",
     "byline": "Newzire Markets Desk",
     "sub_beat": "Trade Explainer"
-  },
-  {
-    "title": "Defence Modernisation Drive: Key Updates to India's Tri-Services Recruitment and Training Framework",
-    "category": "India",
-    "slug": "india-military-recruitment-scheme-updates",
-    "content_html": "<p>India's armed forces are refining their tri-services recruitment, technical skilling, and officer-training pathways to build a younger, more tech-savvy fighting force equipped for multi-domain modern warfare.</p><h2>Integrating Cyber, Drone, and Electronic Warfare Skills</h2><p>Military planners reviewing recent operational lessons worldwide have placed heightened emphasis on autonomous unmanned systems, satellite communications, and battlefield digital integration. Updated training curricula across premier academies combine traditional combat readiness with accredited engineering and technical certifications that also support seamless post-service civilian careers.</p><h2>Sustaining High Morale and Operational Readiness</h2><p>Defense analysts note that ongoing feedback reviews with unit commanders ensure India's recruitment framework balances youthful agility with deep institutional cohesion across the Army, Navy, and Air Force.</p>",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Indian_Military_Academy%2C_Dehradun%2C_Uttrakhand%2C_India.jpg",
-    "image_courtesy": "Photo Credit: Wikimedia Commons",
-    "original_link": "https://www.bbc.co.uk/news/world-asia-india-military-recruitment",
-    "source_name": "BBC News",
-    "date": "18 Nov 2026, 10:35 AM",
-    "iso_date": "2026-11-18T10:35:00+00:00",
-    "byline": "Newzire Defence Desk"
   }
 ]
