@@ -1,5 +1,18 @@
 [
   {
+    "title": "L&T and NVIDIA Partner to Build Gigawatt-Scale AI Factory in India",
+    "category": "Technology",
+    "slug": "lt-nvidia-gigawatt-ai-factory-india",
+    "content_html": "<p>In a landmark development for India's advanced technological capabilities and digital infrastructure ecosystem, engineering major Larsen &amp; Toubro (L&amp;T) has joined hands with global technology titan NVIDIA to construct a gigawatt-scale artificial intelligence factory in India. Operating under the official identity of LTN Compute, this monumental strategic collaboration represents a massive step forward in building high-capacity compute architecture capable of supporting next-generation computational workloads on an unprecedented scale.</p><h2>Building an Integrated Sovereign Compute Infrastructure</h2><p>The joint platform, LTN Compute, has been engineered to offer a comprehensive, end-to-end operational framework tailored to the demanding lifecycle of modern enterprise computing. The newly formed entity brings together essential digital and industrial layers into a single integrated platform, covering heavy power delivery, dedicated physical AI infrastructure, accelerated compute systems, high-capacity cloud architecture, customized software stacks, and enterprise-grade managed services. By fully aligning these critical core components, the initiative addresses the severe infrastructure and energy bottlenecks often associated with setting up large-scale compute environments.</p><h2>Empowering Global Enterprise Applications at Scale</h2><p>As global industries increasingly shift toward data-intensive processing and intelligent automation, the demand for resilient and scalable computing infrastructure has reached historic highs. LTN Compute is specifically designed to meet these complex demands, offering global private enterprises, public institutions, and technology creators an accessible, high-performance platform. The integrated system will enable organizations across the globe to seamlessly develop, optimize, and deploy sophisticated AI applications at scale, supported by reliable power management and full operational service support.</p><h2>Catalyzing Strategic Growth in Digital Infrastructure</h2><p>By uniting L&amp;T’s vast industrial, power, and civil engineering capability with NVIDIA’s industry-leading software and accelerated compute hardware, the initiative underscores India's evolving role as an epicenter for technological innovation and high-tech infrastructure development. The creation of a gigawatt-scale AI factory significantly enhances the nation's strategic position in the global tech hierarchy, proving that high-density compute facilities can be designed and operated efficiently within the domestic ecosystem. Looking ahead, LTN Compute provides a foundational blueprint for sustaining rapid technological expansion, delivering the computational backbone necessary to fuel global enterprise innovation for years to come.</p>",
+    "image_url": "https://live.staticflickr.com/7810/40619147213_7f7b9c4540_b.jpg",
+    "image_courtesy": "Photo Credit: International Railway Summit / Flickr (Representational)",
+    "original_link": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+    "source_name": "The Hindu Business",
+    "byline": "Newzire Technology Desk",
+    "date": "28 Dec 2026, 09:49 PM",
+    "iso_date": "2026-12-28T21:49:17+00:00"
+  },
+  {
     "title": "Can AI Clear India’s 50 Million Court Case Backlog?",
     "category": "India",
     "slug": "ai-solutions-india-court-backlog",
@@ -1308,19 +1321,5 @@
     "date": "20 Nov 2026, 03:44 PM",
     "iso_date": "2026-11-20T15:44:00+00:00",
     "byline": "Newzire Diplomacy Desk"
-  },
-  {
-    "title": "How Indian Deep-Tech and AI Startups Are Solving Healthcare, Agri-Tech, and Vernacular Scale",
-    "category": "Technology",
-    "slug": "indian-ai-startups-solving-challenges",
-    "content_html": "<p>Across India's rapidly maturing startup ecosystem, a new generation of artificial intelligence ventures is focusing less on consumer novelty and more on high-impact real-world bottlenecks—from rural diagnostic screening and precision crop advisories to real-time voice interfaces across 22 official languages.</p><h2>Built for Population-Scale Infrastructure</h2><p>Leveraging India's open digital public infrastructure, startups are training lightweight, low-latency AI models capable of running efficiently on affordable smartphones and clinic tablets. Medical imaging tools developed in Indian labs are already helping district radiologists flag tuberculosis and diabetic retinopathy in minutes rather than days.</p><h2>Exporting Frugal AI Innovation Globally</h2><p>Global venture partners note that solutions engineered to succeed under India's price sensitivity, linguistic diversity, and massive transaction volumes are uniquely suited for adoption across Africa, Southeast Asia, and Latin America—turning Indian deep-tech into a major software export category.</p>",
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/886f/live/a4a715f0-c892-11f1-b0a4-81e564f1cfaa.jpg",
-    "image_courtesy": "Photo Credit: BBC News (RSS Feed)",
-    "original_link": "https://www.bbc.co.uk/news/articles/c820vnln2lzpo?at_medium=RSS&at_campaign=rss",
-    "source_name": "BBC News",
-    "date": "19 Nov 2026, 11:02 AM",
-    "iso_date": "2026-11-19T11:02:00+00:00",
-    "byline": "Newzire Innovation Desk",
-    "sub_beat": "AI & Deep-Tech"
   }
 ]
