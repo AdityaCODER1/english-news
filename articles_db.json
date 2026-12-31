@@ -1,5 +1,18 @@
 [
   {
+    "title": "RBI Warns of Financial Stability Risks as Global AI Boom Relies on Surging Debt",
+    "category": "Economy",
+    "slug": "rbi-warns-ai-debt-risks",
+    "content_html": "<p>The Reserve Bank of India has issued a timely warning regarding the global artificial intelligence boom, highlighting growing systemic vulnerabilities as technology firms increasingly rely on debt to fuel their aggressive infrastructure expansion. According to the central bank's latest Financial Stability Report, the rapid escalation of capital expenditure in the AI sector poses emerging risks to broader credit and equity markets.</p><h2>Debt-Fueled Infrastructure Expansion Raises Alarm</h2><p>In its comprehensive evaluation of macro-financial conditions, the RBI pointed out that major technology corporations are resorting to heavy borrowing, off-balance-sheet financing structures, and complex circular deals to build out expensive computing infrastructure. While the global race for AI supremacy has driven unprecedented capital commitments, the central bank cautioned that such highly leveraged financial models build acute balance-sheet vulnerabilities across the sector.</p><p>The financial regulator underscored that reliance on non-traditional debt instruments and interconnected corporate arrangements could amplify market shocks if commercial returns on AI investments fail to match aggressive market expectations. As borrowing costs remain elevated globally, the burden of servicing large-scale infrastructure debt could strain corporate balance sheets and spill over into broader lending networks.</p><h2>Potential Spillovers Across Credit and Equity Markets</h2><p>The RBI report specifically highlighted potential contagion risks, noting that financial distress or sharp asset revaluations within the technology ecosystem could quickly transmit to wider equity and credit markets. Financial institutions with concentrated exposure to leveraged tech ventures or indirect shadow-banking mechanisms backing these projects remain particularly exposed to market shifts.</p><p>The central bank's analysis calls for heightened vigilance and prudent risk management among financial intermediaries involved in tech-sector financing. By calling out circular funding mechanisms and off-balance-sheet leverage, the RBI emphasized that long-term technological advancement must be supported by transparent, sustainable, and resilient financial architecture.</p><h2>Prudent Oversight in a Transforming Economy</h2><p>As India advances its digital infrastructure and deep-tech capabilities, the RBI's analytical perspective serves as a crucial signal for domestic lenders and international investors alike. Maintaining robust risk assessment standards and monitoring leverage within technology-driven ecosystems will be paramount to safeguarding macro-financial stability against external spillovers and market volatility.</p>",
+    "image_url": "https://live.staticflickr.com/65535/52558004328_4845c00550_b.jpg",
+    "image_courtesy": "Photo Credit: UN Biodiversity / Flickr (Representational)",
+    "original_link": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
+    "source_name": "The Hindu Business",
+    "byline": "Newzire Economy Desk",
+    "date": "31 Dec 2026, 01:31 AM",
+    "iso_date": "2026-12-31T01:31:44+00:00"
+  },
+  {
     "title": "RBI Financial Stability Report Highlights Geopolitical Shocks, Cyber Threats, and AI Risks",
     "category": "Economy",
     "slug": "rbi-financial-stability-report-geopolitical-ai-risks",
@@ -1302,21 +1315,5 @@
     "iso_date": "2026-11-22T14:30:00+00:00",
     "byline": "Newzire Tech Desk",
     "sub_beat": "Tech & Startups"
-  },
-  {
-    "title": "Godavari Pushkaralu Planning Adopts Maha Kumbh Crowd-Management and Digital Infrastructure Model",
-    "category": "India",
-    "slug": "godavari-pushkaralu-maha-kumbh-model",
-    "content_html": "<p>Drawing lessons from large-scale civic logistics at the Maha Kumbh, state administrators overseeing preparations for the upcoming Godavari Pushkaralu have directed departments to adopt an integrated crowd-management, sanitation, and digital navigation blueprint to host millions of pilgrims safely.</p><h2>AI Crowd Analytics and Modular Riverfront Upgrades</h2><p>Plans under review include high-density CCTV analytics to monitor footfall bottlenecks at river ghats, expanded temporary transport hubs, real-time multilingual guidance apps, and zero-waste sanitation corridors along the riverfront. Officials emphasized that early civil works on approach bridges and drinking-water pipelines are being scheduled well ahead of peak pilgrimage dates.</p><h2>Setting a National Benchmark for Mega-Gatherings</h2><p>Urban governance experts note that institutionalizing proven operational playbooks across India's major cultural congregations is transforming pilgrimage management into a disciplined exercise in public safety, heritage preservation, and regional tourism development.</p>",
-    "image_url": "https://th-i.thgim.com/public/incoming/2nwk7h/article71729405.ece/alternates/LANDSCAPE_1200/10237_23_6_2025_13_36_59_1_HAVELOCKBRIDGE.JPG",
-    "image_courtesy": "Photo Credit: The Hindu (RSS Feed)",
-    "original_link": "https://www.thehindu.com/news/national/andhra-pradesh/adopt-best-practices-from-maha-kumbh-meal-for-conduct-of-godavaripushkaralu-cm-tells-officials/article71729072.ece",
-    "source_name": "The Hindu",
-    "date": "22 Nov 2026, 11:20 AM",
-    "iso_date": "2026-11-22T11:20:00+00:00",
-    "byline": "Newzire National Desk",
-    "media_type": "photo",
-    "media_badge": "14 Photos",
-    "media_tag": "Photo Essay"
   }
 ]
